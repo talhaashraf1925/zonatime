@@ -1,0 +1,28 @@
+.navbar {
+    background: #0D0D0D;
+    
+}
+
+.header-btn .btn {
+    background: #181818;
+    color: white;
+    border-radius: 0%;
+    transition: 1s;
+}
+
+.header-btn .btn:hover {
+    background: white;
+    color: black;
+    transition: 1.1s;
+}
+
+.header-btn .btn2 {
+    background: #988A6B;
+    color: #BFBEB5;
+    transition: 1s;
+}
+.header-btn .btn2:hover {
+   background: #BFBEB5;
+   color: #988A6B;
+   transition: 1.1s;
+}
